@@ -14,7 +14,7 @@ pub fn format_count(n: usize) -> String {
   let mut out = String::with_capacity(s.len() + s.len() / 3);
   let rem = s.len() % 3;
   for (i, ch) in s.chars().enumerate() {
-    if i > 0 && (i == rem || (i > rem && (i - rem) % 3 == 0)) {
+    if i > 0 && (i == rem || (i > rem && (i - rem).is_multiple_of(3))) {
       out.push(',');
     }
     out.push(ch);

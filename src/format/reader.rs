@@ -290,7 +290,12 @@ impl Reader {
     };
 
     self.dfs_sub_anagrams_streaming(
-      nodes, root, 0, &mut counts, min_len, &mut callback,
+      nodes,
+      root,
+      0,
+      &mut counts,
+      min_len,
+      &mut callback,
     );
   }
 
